@@ -1,3 +1,7 @@
 # Ignore secrets and local logs
 logs/
 scripts/alpaca_secrets.py
+
+# Ignore Python bytecode
+__pycache__/
+*.py[cod]

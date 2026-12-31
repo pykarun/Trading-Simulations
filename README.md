@@ -94,6 +94,8 @@ This project includes a devcontainer configuration for GitHub Codespaces. Simply
 
 #### Setup Alpaca Credentials
 
+If your Alpaca credentials have been exposed, revoke and regenerate them in Alpaca, including paper trading keys. Removing files from the current checkout does not remove secrets from Git history or existing clones.
+
 Create a file `scripts/alpaca_secrets.py` with your Alpaca API credentials:
 ```python
 ALPACA_API_KEY_ID = "YOUR_ALPACA_API_KEY_ID"
